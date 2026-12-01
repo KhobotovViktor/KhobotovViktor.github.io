@@ -11,14 +11,42 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="icon" type="image/png" href="./favicon.png" />
     <title>Aether & Steel: Dark Fantasy Idle</title>
-    <!-- Local Pixel Fonts: Rosencrantz & Guildenstern NBP -->
-    <link rel="preload" href="./fonts/RosencrantzNbp.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="preload" href="./fonts/GuildensternNbp.ttf" as="font" type="font/ttf" crossorigin>
-    <!-- Google Fonts: Pixel & Dark Fantasy Fallbacks -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=MedievalSharp&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Preload Splash Branding Assets for Zero-Flash Cold Boot -->
+    <link rel="preload" href="./assets/ui/splash_game_logo.webp" as="image" type="image/webp">
+    <link rel="preload" href="./assets/ui/splash_studio_logo.webp" as="image" type="image/webp">
+    <!-- Offline Bundled Typography: Cormorant SC (Gothic Display), Manrope (Crisp UI Sans), Guildenstern/Rosencrantz NBP (Retro Accents) -->
+    <link rel="preload" href="./fonts/manrope-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/cormorant-sc-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
     <style>
+      @font-face {
+        font-family: 'Rosencrantz NBP';
+        src: local('Rosencrantz NBP'), url('./fonts/RosencrantzNbp.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Rosencrantz';
+        src: local('Rosencrantz NBP'), url('./fonts/RosencrantzNbp.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Guildenstern NBP';
+        src: url('./fonts/GuildensternNbp.ttf?v=20261108_fixed') format('truetype'), local('Guildenstern NBP');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Guildenstern';
+        src: url('./fonts/GuildensternNbp.ttf?v=20261108_fixed') format('truetype'), local('Guildenstern NBP');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
       /* Prevent elastic bounce on iOS / mobile */
       html, body {
         height: 100%;
@@ -47,12 +75,175 @@
       ::-webkit-scrollbar-thumb:hover {
         background: #5b4f8a;
       }
+
+      /* Zero-flash Gothic Launch Splash */
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: max(28px, env(safe-area-inset-top)) 24px max(28px, env(safe-area-inset-bottom));
+        background:
+          radial-gradient(ellipse 88% 52% at 50% 42%, rgba(104, 62, 184, 0.22) 0%, rgba(26, 20, 48, 0.56) 44%, rgba(10, 9, 16, 0.98) 78%),
+          #0a0910;
+        opacity: 1;
+        transform: scale(1);
+        transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+        pointer-events: auto;
+      }
+      #boot-splash.boot-splash-exit {
+        opacity: 0;
+        transform: scale(1.02);
+        pointer-events: none;
+      }
+      .boot-splash-center {
+        flex: 1;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .boot-splash-aura {
+        position: absolute;
+        width: min(76vw, 310px);
+        height: min(44vw, 175px);
+        border-radius: 999px;
+        background: radial-gradient(circle, rgba(56, 189, 248, 0.20) 0%, rgba(147, 51, 234, 0.16) 45%, transparent 74%);
+        filter: blur(26px);
+        animation: bootSplashPulse 2.4s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .boot-splash-game-logo {
+        position: relative;
+        width: min(84vw, 340px);
+        max-height: 220px;
+        -o-object-fit: contain;
+           object-fit: contain;
+        filter: drop-shadow(0 14px 32px rgba(0, 0, 0, 0.88)) drop-shadow(0 0 22px rgba(56, 189, 248, 0.22));
+        animation: bootSplashReveal 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+      .boot-splash-progress-wrap {
+        position: relative;
+        margin-top: 28px;
+        width: min(62vw, 236px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 11px;
+      }
+      .boot-splash-track {
+        width: 100%;
+        height: 5px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(245, 197, 66, 0.26);
+        box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 12px rgba(245, 158, 11, 0.12);
+        overflow: hidden;
+      }
+      #boot-splash-bar {
+        width: 14%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #b45309 0%, #f59e0b 55%, #fef08a 100%);
+        box-shadow: 0 0 10px rgba(251, 191, 36, 0.72);
+        transition: width 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      #boot-splash-label {
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: rgba(235, 222, 192, 0.74);
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+      }
+      .boot-splash-footer {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 4px;
+      }
+      .boot-splash-divider {
+        width: 52px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(168, 180, 198, 0.32), transparent);
+      }
+      .boot-splash-studio-logo {
+        height: 48px;
+        width: auto;
+        -o-object-fit: contain;
+           object-fit: contain;
+        opacity: 0.92;
+        filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.7)) brightness(1.08);
+      }
+      @keyframes bootSplashPulse {
+        0%, 100% { opacity: 0.72; transform: scale(0.97); }
+        50% { opacity: 1; transform: scale(1.05); }
+      }
+      @keyframes bootSplashReveal {
+        from { opacity: 0; transform: translateY(6px) scale(0.96); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+      }
     </style>
-    <script type="module" crossorigin src="./assets/index-BhvVSF4U.js"></script>
+    <script type="module" crossorigin src="./assets/index-D2Is7hIR.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-C60VTYGl.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-RJFcDpwp.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CMnnCBGb.css">
   </head>
   <body class="bg-[#0a0910] text-gray-100 font-sans antialiased select-none overflow-hidden">
+    <div id="boot-splash" role="status" aria-live="polite">
+      <div class="boot-splash-center">
+        <div class="boot-splash-aura"></div>
+        <img
+          src="./assets/ui/splash_game_logo.webp"
+          alt="Aether & Steel: Dark Fantasy Idle"
+          class="boot-splash-game-logo"
+          decoding="sync"
+          fetchpriority="high"
+        />
+        <div class="boot-splash-progress-wrap">
+          <div class="boot-splash-track">
+            <div id="boot-splash-bar"></div>
+          </div>
+          <div id="boot-splash-label">ЗАГРУЗКА ПОДЗЕМЕЛИЙ...</div>
+        </div>
+      </div>
+      <div class="boot-splash-footer">
+        <div class="boot-splash-divider"></div>
+        <img
+          src="./assets/ui/splash_studio_logo.webp"
+          alt="AVTech"
+          class="boot-splash-studio-logo"
+          decoding="sync"
+        />
+      </div>
+    </div>
+    <script>
+      (function () {
+        window.__BOOT_SPLASH_START__ = typeof performance !== 'undefined' ? performance.now() : Date.now();
+        var el = document.getElementById('boot-splash');
+        if (!el) return;
+        try {
+          var p = new URLSearchParams(window.location.search);
+          if (p.get('seed') === 'marketing' || p.get('tab') || p.get('modal')) {
+            window.__BOOT_SPLASH_SKIPPED__ = true;
+            el.style.display = 'none';
+            return;
+          }
+          var savedLang = (localStorage.getItem('game_language') || (navigator.language || 'ru').slice(0, 2)).toLowerCase();
+          var label = document.getElementById('boot-splash-label');
+          if (label && savedLang !== 'ru') {
+            label.textContent = 'ENTERING THE DUNGEONS...';
+          }
+        } catch (e) {}
+      })();
+    </script>
     <div id="root" class="h-full w-full flex flex-col justify-center items-center"></div>
   </body>
 </html>

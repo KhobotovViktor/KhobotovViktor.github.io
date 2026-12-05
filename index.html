@@ -194,9 +194,9 @@
         to { opacity: 1; transform: translateY(0) scale(1); }
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-DFvD3LaA.js"></script>
+    <script type="module" crossorigin src="./assets/index-DxroudUd.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-C60VTYGl.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CAtU9xBk.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Ce1dq9zx.css">
   </head>
   <body class="bg-[#0a0910] text-gray-100 font-sans antialiased select-none overflow-hidden">
     <div id="boot-splash" role="status" aria-live="polite">
@@ -228,6 +228,14 @@
     </div>
     <script>
       (function () {
+        try {
+          if (window.AndroidBridge && typeof window.AndroidBridge.getCutoutTopDp === 'function') {
+            var topDp = Number(window.AndroidBridge.getCutoutTopDp()) || 0;
+            if (topDp > 0) {
+              document.documentElement.style.setProperty('--android-cutout-top', topDp + 'px');
+            }
+          }
+        } catch (e) {}
         window.__BOOT_SPLASH_START__ = typeof performance !== 'undefined' ? performance.now() : Date.now();
         var el = document.getElementById('boot-splash');
         if (!el) return;

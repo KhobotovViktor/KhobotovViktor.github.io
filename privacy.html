@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Политика конфиденциальности / Privacy Policy — Aether & Steel: Dark Fantasy Idle</title>
+  <title>Privacy Policy / Политика конфиденциальности — Aether &amp; Steel: Dark Idle RPG / Dark Fantasy Idle</title>
   <style>
     :root {
       --primary-color: #f59e0b;
@@ -13,12 +13,15 @@
       --text-main: #e2e8f0;
       --text-muted: #94a3b8;
     }
+    html {
+      scroll-behavior: smooth;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       line-height: 1.65;
-      max-width: 900px;
+      max-width: 920px;
       margin: 20px auto;
-      padding: 0 20px;
+      padding: 0 20px 40px;
       color: var(--text-main);
       background-color: var(--bg-color);
     }
@@ -47,6 +50,10 @@
       font-size: 13px;
       transition: all 0.2s ease;
     }
+    .lang-btn.highlight {
+      border-color: rgba(245, 158, 11, 0.65);
+      color: #fde68a;
+    }
     .lang-btn:hover, .lang-btn:focus {
       background: #f59e0b;
       color: #000;
@@ -57,15 +64,20 @@
       border-bottom: 2px solid var(--border-color);
       padding-bottom: 12px;
       font-size: 24px;
+      margin-top: 0;
     }
     h2 {
       color: #f59e0b;
-      margin-top: 26px;
+      margin-top: 24px;
       font-size: 18px;
     }
     p, li {
       color: #cbd5e1;
       font-size: 14.5px;
+    }
+    a {
+      color: #fbbf24;
+      text-decoration: underline;
     }
     ul {
       padding-left: 20px;
@@ -73,13 +85,30 @@
     li {
       margin-bottom: 6px;
     }
+    code {
+      background: #231f36;
+      border: 1px solid #3d355c;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: #fde68a;
+    }
     .card {
       background: var(--card-bg);
       border: 1px solid var(--border-color);
       border-radius: 12px;
       padding: 24px;
-      margin-bottom: 35px;
+      margin-bottom: 32px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      scroll-margin-top: 90px;
+    }
+    .deletion-box {
+      background: rgba(239, 68, 68, 0.08);
+      border-left: 4px solid #ef4444;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-top: 16px;
+      scroll-margin-top: 90px;
     }
     .contact-box {
       background: rgba(245, 158, 11, 0.08);
@@ -88,17 +117,18 @@
       border-radius: 6px;
       margin-top: 22px;
     }
-    .contact-box a {
-      color: #fbbf24;
-      text-decoration: underline;
+    .meta-note {
+      color: var(--text-muted);
+      font-size: 13.5px;
     }
   </style>
 </head>
 <body>
 
   <div class="lang-switcher">
-    <a href="#ru" class="lang-btn">🇷🇺 Русский</a>
     <a href="#en" class="lang-btn">🇬🇧 English</a>
+    <a href="#ru" class="lang-btn">🇷🇺 Русский</a>
+    <a href="#deletion" class="lang-btn highlight">🗑 Data Deletion / Удаление данных</a>
     <a href="#de" class="lang-btn">🇩🇪 Deutsch</a>
     <a href="#es" class="lang-btn">🇪🇸 Español</a>
     <a href="#fr" class="lang-btn">🇫🇷 Français</a>
@@ -110,194 +140,277 @@
     <a href="#pt" class="lang-btn">🇧🇷 Português</a>
   </div>
 
+  <!-- ENGLISH -->
+  <div id="en" class="card">
+    <h1>Privacy Policy</h1>
+    <p class="meta-note"><em>Last updated: December 16, 2026</em></p>
+    <p>
+      This Privacy Policy explains how <strong>AV Tech Games</strong> (Developer: <strong>Viktor Aleksandrovich Khobotov</strong>)
+      and <strong>AV Tech</strong> (Individual Entrepreneur <strong>Sorokina Alesya Viktorovna</strong>, publisher on RuStore and AppGallery)
+      collect, use, store, and protect information in the mobile game
+      <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong>
+      (Android package ID: <code>com.darkfantasy.idle.alchemist</code>, hereinafter &ldquo;the Game&rdquo;).
+    </p>
+
+    <h2>1. Information We Collect &amp; Data Minimization</h2>
+    <ul>
+      <li><strong>No mandatory personal registration:</strong> The Game does not require creating an account with your real name, physical address, phone number, contacts list, photos, or precise GPS location.</li>
+      <li><strong>Local &amp; Optional Cloud Saves (Supabase):</strong> Game progress is primarily stored locally on your device. To support optional cloud save backup, cross-device recovery, player gift delivery, and the in-game Leaderboard, the Game assigns a random pseudonymous Player ID (UUID) and may transmit your gameplay progress, chosen display nickname, highest floor reached, and unlocked cosmetic titles/frames to <strong>Supabase</strong>.</li>
+      <li><strong>In-Game Support Tickets (Supabase):</strong> If you voluntarily submit a support request inside the Game, we process your message, optional contact info you choose to share (such as Email or Telegram @username), and technical diagnostics (app version, current floor, device model, OS version) solely to investigate issues and reply to you.</li>
+      <li><strong>Advertising &amp; Technical Identifiers:</strong> To serve optional rewarded video ads (initiated only by the player), enforce frequency caps, and prevent ad fraud, our advertising SDK partners may collect pseudonymous device/advertising identifiers (<strong>Google Advertising ID / AAID / AD_ID</strong>, OAID), IP address, approximate coarse location, device characteristics, and ad interaction metrics.</li>
+    </ul>
+
+    <h2>2. Third-Party Services &amp; Store-Specific Monetization</h2>
+    <ul>
+      <li><strong>Yandex Mobile Ads SDK:</strong> Rewarded video ad delivery and mediation — <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Privacy Policy</a>.</li>
+      <li><strong>VK Ads / myTarget SDK:</strong> Backup rewarded video ad delivery and mediation — <a href="https://legal.my.com/us/general/privacy/" target="_blank" rel="noopener noreferrer">VK / myTarget Privacy Policy</a>.</li>
+      <li><strong>Supabase:</strong> Cloud save backup, leaderboard entries, and support ticket storage — <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>.</li>
+      <li><strong>In-App Purchases (Store-Specific Notice):</strong> The <strong>Google Play</strong> edition (<em>Aether &amp; Steel: Dark Idle RPG</em>) contains <strong>no paid in-app purchases</strong>. Optional paid in-app purchases exist solely in separate editions distributed via <strong>RuStore</strong> (RuStore Pay) and <strong>Huawei AppGallery</strong> (Huawei IAP), where all financial transactions are processed exclusively by those official platform payment gateways; the Game never accesses or stores payment card data.</li>
+    </ul>
+
+    <h2>3. Data Security &amp; Retention</h2>
+    <ul>
+      <li>All data transmitted between the Game and cloud/advertising servers is encrypted in transit using <strong>HTTPS / TLS</strong>.</li>
+      <li>We do not sell your personal data to third parties.</li>
+      <li>Cloud saves and leaderboard records are retained while you continue using the Game or until you request deletion. Support tickets are retained only as long as needed to resolve your inquiry.</li>
+    </ul>
+
+    <div id="deletion" class="deletion-box">
+      <h2 style="margin-top:0;">4. Account &amp; Data Deletion</h2>
+      <p>You can delete your data at any time:</p>
+      <ul>
+        <li><strong>Local device data:</strong> Use <em>Settings &rarr; Reset Progress</em> inside the Game, or clear the app data / uninstall the Game from your device.</li>
+        <li><strong>Cloud data (Supabase cloud save, Player ID, Leaderboard entry, and Support tickets):</strong> Email us at <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (or <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) with the subject <strong>&ldquo;Data Deletion Request — Aether &amp; Steel&rdquo;</strong> and include your in-game <strong>Player ID</strong> (visible in Settings) or leaderboard nickname.</li>
+        <li><strong>Processing time:</strong> All associated cloud records are permanently deleted within <strong>30 days</strong> of receiving your request, with no personal data retained afterward.</li>
+      </ul>
+    </div>
+
+    <h2>5. Children&rsquo;s Privacy</h2>
+    <p>
+      The Game is intended for a general audience aged <strong>13 and older</strong> and is not directed at children under 13 (or the minimum digital consent age in your country). We do not knowingly collect personal information from children. If a parent or guardian believes a child has provided personal data (for example, via a support ticket), please contact us and we will promptly delete it.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in features, SDKs, or legal requirements. The latest revision date is always shown at the top of this page.</p>
+
+    <div class="contact-box">
+      <strong>Developer Contacts:</strong><br>
+      Developer / Publisher (Google Play): <strong>AV Tech Games</strong> — Viktor Aleksandrovich Khobotov<br>
+      Publisher (RuStore / AppGallery): <strong>AV Tech</strong> — IE Sorokina Alesya Viktorovna<br>
+      Primary Email: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a><br>
+      Additional Email: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+    </div>
+  </div>
+
   <!-- РУССКИЙ -->
   <div id="ru" class="card">
     <h1>Политика конфиденциальности</h1>
-    <p><em>Дата последнего обновления: 10 ноября 2026 г.</em></p>
-    <p>Настоящая Политика конфиденциальности описывает порядок сбора, использования и защиты информации при использовании мобильной игры <strong>«Aether & Steel: Dark Fantasy Idle»</strong> (далее — «Игра»), разработанной индивидуальным предпринимателем <strong>Сорокина Алеся Викторовна (AV Tech)</strong>.</p>
+    <p class="meta-note"><em>Дата последнего обновления: 16 декабря 2026 г.</em></p>
+    <p>
+      Настоящая Политика конфиденциальности описывает порядок сбора, использования, хранения и защиты информации в мобильной игре
+      <strong>«Aether &amp; Steel: Dark Idle RPG»</strong> / <strong>«Aether &amp; Steel: Dark Fantasy Idle»</strong>
+      (пакет Android: <code>com.darkfantasy.idle.alchemist</code>, далее — «Игра»), разрабатываемой
+      <strong>AV Tech Games</strong> (<strong>Хоботов Виктор Александрович</strong>) и публикуемой в RuStore / AppGallery
+      <strong>AV Tech</strong> (<strong>ИП Сорокина Алеся Викторовна</strong>).
+    </p>
 
     <h2>1. Сбор и обработка данных</h2>
     <p>Мы соблюдаем принцип минимизации собираемых данных:</p>
     <ul>
-      <li>Игра <strong>не требует обязательной регистрации</strong> и <strong>не собирает</strong> персональные данные прямого доступа (паспортные данные, адрес, список контактов, телефонные номера).</li>
-      <li>Игровой прогресс сохраняется локально на устройстве либо анонимно синхронизируется с облачной базой Supabase при входе пользователя.</li>
-      <li><strong>Служба обратной связи и тикеты:</strong> При отправке обращения через встроенную форму «Служба поддержки» пользователь может добровольно указать контактные данные (Email или Telegram @username) исключительно для получения ответа разработчика. Техническая диагностика (версия игры, этаж, модель устройства) собирается исключительно для воспроизведения и устранения ошибок.</li>
+      <li><strong>Без обязательной регистрации:</strong> Игра не требует ввода ФИО, паспортных данных, домашнего адреса, номера телефона, доступа к контактам или точной геолокации.</li>
+      <li><strong>Локальные и облачные сохранения, Таблица лидеров (Supabase):</strong> Игровой прогресс хранится локально на устройстве. Для резервного копирования прогресса, доставки подарков поддержки и работы Таблицы лидеров создаётся обезличенный идентификатор игрока (UUID); в облачную базу <strong>Supabase</strong> передаются игровое сохранение, выбранный игроком никнейм, рекорд этажа и декоративные титулы/рамки.</li>
+      <li><strong>Служба поддержки и тикеты (Supabase):</strong> При добровольной отправке обращения через встроенную форму поддержки пользователь может указать контакт (Email или Telegram @username) исключительно для получения ответа. Техническая диагностика (версия игры, этаж, модель устройства, версия ОС) используется только для исправления ошибок.</li>
+      <li><strong>Рекламные и технические идентификаторы:</strong> Для показа добровольной видеорекламы с вознаграждением (запускаемой только по нажатию игрока), ограничения частоты показов и защиты от фрода рекламные SDK могут обрабатывать обезличенные идентификаторы (<strong>Google Advertising ID / AAID / AD_ID</strong>, OAID), IP-адрес, модель устройства и события взаимодействия с рекламой.</li>
     </ul>
 
-    <h2>2. Сторонние сервисы и реклама</h2>
+    <h2>2. Сторонние сервисы и монетизация</h2>
     <ul>
-      <li><strong>Рекламные сервисы (Yandex Mobile Ads, VK Ads, Huawei Petal Ads):</strong> могут обрабатывать обезличенные рекламные идентификаторы (OAID / AD_ID) исключительно для показа видеорекламы с вознаграждением по инициативе игрока.</li>
-      <li><strong>Платежи (RuStore In-App Purchases / AppGallery IAP):</strong> все финансовые транзакции обрабатываются на стороне защищенных платежных шлюзов магазинов; Игра не имеет доступа к данным банковских карт.</li>
+      <li><strong>Yandex Mobile Ads SDK:</strong> показ и медиация видеорекламы с вознаграждением — <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a>.</li>
+      <li><strong>VK Ads / myTarget SDK:</strong> резервный показ и медиация видеорекламы — <a href="https://vk.com/privacy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности VK</a>.</li>
+      <li><strong>Supabase:</strong> облачные сохранения, Таблица лидеров и обращения в поддержку — <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Supabase</a>.</li>
+      <li><strong>Покупки в приложении (в зависимости от магазина):</strong> Версия для <strong>Google Play</strong> (<em>Aether &amp; Steel: Dark Idle RPG</em>) <strong>не содержит платных покупок</strong>. Платные товары доступны только в отдельных сборках для <strong>RuStore</strong> (RuStore Pay) и <strong>Huawei AppGallery</strong> (Huawei IAP); все платежи проходят на стороне защищённых шлюзов этих магазинов, Игра не имеет доступа к данным банковских карт.</li>
     </ul>
 
-    <h2>3. Права пользователя и удаление данных</h2>
-    <p>Пользователь имеет право запросить удаление своего аккаунта и связанных данных сохранения в любой момент, направив запрос на контактный email.</p>
+    <h2>3. Безопасность и сроки хранения данных</h2>
+    <ul>
+      <li>Передача данных между Игрой и серверами защищена шифрованием <strong>HTTPS / TLS</strong>.</li>
+      <li>Мы не продаём персональные данные третьим лицам.</li>
+      <li>Облачные сохранения и записи Таблицы лидеров хранятся в течение срока использования Игры либо до получения запроса на удаление. Тикеты поддержки хранятся только до решения обращения.</li>
+    </ul>
+
+    <div class="deletion-box">
+      <h2 style="margin-top:0;">4. Права пользователя и удаление данных</h2>
+      <ul>
+        <li><strong>Локальные данные:</strong> можно удалить в любой момент через <em>Настройки &rarr; Сброс прогресса</em> либо удалив приложение / очистив его кэш на устройстве.</li>
+        <li><strong>Облачные данные (сохранение Supabase, Player ID, запись в Таблице лидеров, тикеты поддержки):</strong> отправьте письмо на <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (или <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) с темой <strong>«Удаление данных — Aether &amp; Steel»</strong> и укажите свой игровой <strong>Player ID</strong> (из раздела Настроек) или никнейм.</li>
+        <li><strong>Срок удаления:</strong> все связанные облачные записи безвозвратно удаляются в течение <strong>30 дней</strong> с момента обращения.</li>
+      </ul>
+    </div>
+
+    <h2>5. Конфиденциальность детей</h2>
+    <p>
+      Игра предназначена для аудитории от <strong>13 лет и старше</strong> и не ориентирована на детей младше 13 лет. Мы сознательно не собираем персональные данные детей. Если родитель или опекун считает, что ребёнок передал свои контакты (например, через форму поддержки), напишите нам — мы незамедлительно удалим эти данные.
+    </p>
 
     <div class="contact-box">
       <strong>Контакты разработчика:</strong><br>
-      Разработчик: ИП Сорокина Алеся Викторовна (AV Tech)<br>
-      Электронная почта: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
-    </div>
-  </div>
-
-  <!-- ENGLISH -->
-  <div id="en" class="card">
-    <h1>Privacy Policy</h1>
-    <p><em>Last updated: November 10, 2026</em></p>
-    <p>This Privacy Policy describes how <strong>AV Tech (Individual Entrepreneur Sorokina Alesya Viktorovna)</strong> collects, uses, and safeguards information when you play <strong>"Aether & Steel: Dark Fantasy Idle"</strong> ("the Game").</p>
-
-    <h2>1. Information Collection & Data Minimization</h2>
-    <ul>
-      <li>The Game <strong>does not require mandatory registration</strong> and <strong>does not collect</strong> direct personal identifiers (such as physical address, phone number, or address book contacts).</li>
-      <li>Game progress is stored locally on your device or anonymously synchronized via secure cloud storage upon player login.</li>
-      <li><strong>In-game Support Tickets:</strong> When submitting an issue via the in-game support form, users may voluntarily provide contact details (Email or Telegram @username) solely for developer follow-up. Technical diagnostics (game version, floor, device model) are processed solely for debugging and performance fixes.</li>
-    </ul>
-
-    <h2>2. Third-Party Services & Monetization</h2>
-    <ul>
-      <li><strong>Advertising Partners (Yandex Mobile Ads, VK Ads, Huawei Petal Ads):</strong> May process pseudonymous identifiers (OAID / AD_ID) solely for rewarded ad verification and frequency capping.</li>
-      <li><strong>In-App Purchases (RuStore Pay, Huawei IAP):</strong> Handled securely by official platform stores. The Game never processes or stores financial credentials.</li>
-    </ul>
-
-    <div class="contact-box">
-      <strong>Contact Us:</strong><br>
-      Developer: AV Tech (IE Sorokina Alesya Viktorovna)<br>
-      Email: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      Разработчик / Издатель (Google Play): <strong>AV Tech Games</strong> — Хоботов Виктор Александрович<br>
+      Издатель (RuStore / AppGallery): <strong>AV Tech</strong> — ИП Сорокина Алеся Викторовна<br>
+      Основная почта: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a><br>
+      Дополнительная почта: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- DEUTSCH -->
   <div id="de" class="card">
     <h1>Datenschutzerklärung</h1>
-    <p><em>Zuletzt aktualisiert: 10. November 2026</em></p>
-    <p>Diese Datenschutzerklärung beschreibt die Erhebung und Verwendung von Informationen beim Spielen von <strong>„Aether & Steel: Dark Fantasy Idle“</strong> durch <strong>AV Tech (Sorokina Alesya Viktorovna)</strong>.</p>
-    <h2>1. Datenerhebung und Support-Tickets</h2>
-    <p>Das Spiel erfordert keine Registrierung. Spielfortschritte werden lokal oder optional in der Cloud gespeichert. Beim Einreichen eines Support-Tickets können Kontaktdaten freiwillig angegeben werden, um eine Rückmeldung der Entwickler zu erhalten.</p>
-    <h2>2. Drittanbieter & Werbedienste</h2>
-    <p>Pseudonyme Werbe-IDs (OAID/AD_ID) werden ausschließlich für optionale Belohnungsvideos verwendet. Zahlungen werden sicher über offizielle App-Stores abgewickelt.</p>
+    <p class="meta-note"><em>Zuletzt aktualisiert: 16. Dezember 2026</em></p>
+    <p>Diese Datenschutzerklärung gilt für <strong>„Aether &amp; Steel: Dark Idle RPG“</strong> / <strong>„Aether &amp; Steel: Dark Fantasy Idle“</strong> (<code>com.darkfantasy.idle.alchemist</code>) von <strong>AV Tech Games</strong> (Viktor Aleksandrovich Khobotov) &amp; <strong>AV Tech</strong> (Sorokina Alesya Viktorovna).</p>
+    <h2>1. Datenerhebung, Cloud-Speicherung &amp; Support</h2>
+    <p>Das Spiel erfordert keine Registrierung. Spielfortschritte werden lokal gespeichert und optional anonym per UUID mit <strong>Supabase</strong> synchronisiert (Cloud-Backup, Bestenliste mit frei gewähltem Spitznamen, Support-Tickets). Alle Übertragungen erfolgen verschlüsselt per HTTPS/TLS.</p>
+    <h2>2. Drittanbieter &amp; Werbung</h2>
+    <p><strong>Yandex Mobile Ads</strong> und <strong>VK Ads / myTarget</strong> verarbeiten pseudonyme Werbe-IDs (AAID/AD_ID, OAID) ausschließlich für freiwillige Belohnungsvideos. Die Google-Play-Version enthält keine kostenpflichtigen In-App-Käufe (In-App-Käufe bestehen nur in separaten RuStore-/AppGallery-Versionen).</p>
+    <h2>3. Datenlöschung &amp; Jugendschutz (13+)</h2>
+    <p>Das Spiel richtet sich an Nutzer ab 13 Jahren. Zur dauerhaften Löschung Ihrer Cloud-Daten (innerhalb von 30 Tagen) senden Sie bitte Ihre Spieler-ID an eine der untenstehenden E-Mail-Adressen.</p>
     <div class="contact-box">
-      <strong>Kontakt:</strong><br>
-      E-Mail: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>Kontakt:</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      E-Mail: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- ESPAÑOL -->
   <div id="es" class="card">
     <h1>Política de Privacidad</h1>
-    <p><em>Última actualización: 10 de noviembre de 2026</em></p>
-    <p>Esta Política de Privacidad rige el uso del juego <strong>"Aether & Steel: Dark Fantasy Idle"</strong>, desarrollado por <strong>AV Tech (Sorokina Alesya Viktorovna)</strong>.</p>
-    <h2>1. Recopilación de datos y Soporte</h2>
-    <p>No recopilamos información personal identificable directa. Al enviar un ticket de soporte, el usuario puede proporcionar voluntariamente su contacto para recibir asistencia técnica.</p>
-    <h2>2. Pagos y Publicidad</h2>
-    <p>Los identificadores publicitarios (OAID / AD_ID) se usan solo para recompensas opcionales en video. Todos los pagos se procesan de forma segura en las tiendas oficiales.</p>
+    <p class="meta-note"><em>Última actualización: 16 de diciembre de 2026</em></p>
+    <p>Esta Política de Privacidad aplica al juego <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong> (<code>com.darkfantasy.idle.alchemist</code>), desarrollado por <strong>AV Tech Games</strong> (Viktor Aleksandrovich Khobotov) y <strong>AV Tech</strong> (Sorokina Alesya Viktorovna).</p>
+    <h2>1. Recopilación de datos, Nube y Soporte</h2>
+    <p>No exigimos registro personal obligatorio. El progreso se guarda localmente y puede sincronizarse de forma anónima (UUID) con <strong>Supabase</strong> para copias en la nube, clasificación (apodo opcional) y tickets de soporte. Toda transmisión se cifra mediante HTTPS/TLS.</p>
+    <h2>2. Servicios de terceros y Publicidad</h2>
+    <p><strong>Yandex Mobile Ads</strong> y <strong>VK Ads / myTarget</strong> pueden procesar identificadores publicitarios (AAID/AD_ID, OAID) únicamente para anuncios con recompensa opcionales. La edición de Google Play no incluye compras integradas de pago.</p>
+    <h2>3. Eliminación de datos y Menores (13+)</h2>
+    <p>El juego está dirigido a mayores de 13 años. Para solicitar la eliminación permanente de tus datos en la nube (plazo máximo 30 días), envía tu ID de jugador a nuestro correo de contacto.</p>
     <div class="contact-box">
-      <strong>Contacto:</strong><br>
-      Correo electrónico: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>Contacto:</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      Correo electrónico: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- FRANÇAIS -->
   <div id="fr" class="card">
     <h1>Politique de Confidentialité</h1>
-    <p><em>Dernière mise à jour : 10 novembre 2026</em></p>
-    <p>Cette politique décrit la gestion des données pour le jeu <strong>"Aether & Steel: Dark Fantasy Idle"</strong>, développé par <strong>AV Tech (Sorokina Alesya Viktorovna)</strong>.</p>
-    <h2>1. Collecte et Tickets d'assistance</h2>
-    <p>Le jeu ne nécessite aucune inscription préalable. Les données de contact fournies dans les tickets de support sont strictement utilisées pour répondre aux demandes d'assistance.</p>
-    <h2>2. Services tiers</h2>
-    <p>Les identifiants publicitaires anonymes sont limités aux vidéos avec récompense. Les paiements sont sécurisés par les plateformes de téléchargement.</p>
+    <p class="meta-note"><em>Dernière mise à jour : 16 décembre 2026</em></p>
+    <p>Cette politique s&rsquo;applique au jeu <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong> (<code>com.darkfantasy.idle.alchemist</code>), développé par <strong>AV Tech Games</strong> (Viktor Aleksandrovich Khobotov) et <strong>AV Tech</strong> (Sorokina Alesya Viktorovna).</p>
+    <h2>1. Collecte, Cloud et Assistance</h2>
+    <p>Aucune inscription nominative n&rsquo;est requise. La progression est enregistrée localement et synchronisée via un identifiant anonyme (UUID) sur <strong>Supabase</strong> (sauvegarde cloud, classement avec pseudonyme libre, tickets d&rsquo;assistance). Toutes les données transitent via HTTPS/TLS.</p>
+    <h2>2. Services tiers et Publicité</h2>
+    <p><strong>Yandex Mobile Ads</strong> et <strong>VK Ads / myTarget</strong> utilisent des identifiants publicitaires pseudonymes (AAID/AD_ID, OAID) uniquement pour les vidéos avec récompense. L&rsquo;édition Google Play ne propose aucun achat intégré payant.</p>
+    <h2>3. Suppression des données et Mineurs (13+)</h2>
+    <p>Le jeu s&rsquo;adresse aux utilisateurs de 13 ans et plus. Pour demander la suppression définitive de vos données cloud (sous 30 jours), envoyez votre ID de joueur par e-mail.</p>
     <div class="contact-box">
-      <strong>Contact :</strong><br>
-      E-mail : <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>Contact :</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      E-mail : <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- 简体中文 -->
   <div id="zh" class="card">
     <h1>隐私政策</h1>
-    <p><em>最后更新日期：2026年11月10日</em></p>
-    <p>本隐私政策说明了 <strong>AV Tech (Sorokina Alesya Viktorovna)</strong> 在您游玩 <strong>《Aether & Steel: Dark Fantasy Idle》</strong> 时如何收集与处理信息。</p>
-    <h2>1. 数据收集与客服工单</h2>
-    <p>本游戏无需强制注册账号，不收集姓名、通讯录等敏感个人信息。游戏内提交工单时填写的联系方式仅用于技术支持回复。</p>
-    <h2>2. 第三方广告与支付</h2>
-    <p>广告标识符（OAID / AD_ID）仅用于激励视频广告验证。所有内购均由官方应用商店安全处理，游戏不接触银行卡信息。</p>
+    <p class="meta-note"><em>最后更新日期：2026年12月16日</em></p>
+    <p>本隐私政策适用于由 <strong>AV Tech Games</strong>（Viktor Aleksandrovich Khobotov）与 <strong>AV Tech</strong>（Sorokina Alesya Viktorovna）提供的 <strong>《Aether &amp; Steel: Dark Idle RPG》/《Aether &amp; Steel: Dark Fantasy Idle》</strong>（包名：<code>com.darkfantasy.idle.alchemist</code>）。</p>
+    <h2>1. 数据收集、云存档与客服</h2>
+    <p>本游戏无需强制实名注册。游戏进度默认保存在本地，并可通过匿名 UUID 与 <strong>Supabase</strong> 同步云存档、排行榜（自选昵称）及自愿提交的客服工单。所有网络传输均使用 HTTPS/TLS 加密。</p>
+    <h2>2. 第三方广告与商店说明</h2>
+    <p><strong>Yandex Mobile Ads</strong> 与 <strong>VK Ads / myTarget</strong> 仅使用匿名广告标识符（AAID/AD_ID、OAID）展示玩家主动触发的激励视频广告。Google Play 版本不包含付费内购。</p>
+    <h2>3. 数据删除与儿童隐私（13+）</h2>
+    <p>本游戏面向 13 岁及以上用户。如需永久删除云端数据（30 天内处理完毕），请携带您的游戏内玩家 ID 发送邮件联系我们。</p>
     <div class="contact-box">
-      <strong>开发者联系方式：</strong><br>
-      电子邮箱：<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>开发者联系方式：</strong>AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      电子邮箱：<a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>、<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- 繁體中文 -->
   <div id="zht" class="card">
     <h1>隱私權政策</h1>
-    <p><em>最後更新日期：2026年11月10日</em></p>
-    <p>本隱私權政策適用於 <strong>AV Tech (Sorokina Alesya Viktorovna)</strong> 所開發的 <strong>《Aether & Steel: Dark Fantasy Idle》</strong>。</p>
-    <h2>1. 資料收集與客服工單</h2>
-    <p>本遊戲不強制註冊帳號，不收集電話與聯絡人等隱私資訊。提交客服問題時填寫之聯絡資訊僅用於技術解答。</p>
-    <h2>2. 第三方服務</h2>
-    <p>匿名廣告識別碼僅用於獎勵廣告發放，商店付款全權由官方平台安全代收代付。</p>
+    <p class="meta-note"><em>最後更新日期：2026年12月16日</em></p>
+    <p>本隱私權政策適用於由 <strong>AV Tech Games</strong>（Viktor Aleksandrovich Khobotov）與 <strong>AV Tech</strong>（Sorokina Alesya Viktorovna）提供之 <strong>《Aether &amp; Steel: Dark Idle RPG》/《Aether &amp; Steel: Dark Fantasy Idle》</strong>（套件：<code>com.darkfantasy.idle.alchemist</code>）。</p>
+    <h2>1. 資料收集與雲端儲存</h2>
+    <p>本遊戲不強制註冊個人帳號。進度儲存於本機，並透過匿名 UUID 與 <strong>Supabase</strong> 同步雲端備份、排行榜（自訂暱稱）及客服回報。所有連線皆經 HTTPS/TLS 加密。</p>
+    <h2>2. 第三方廣告與內購說明</h2>
+    <p><strong>Yandex Mobile Ads</strong> 與 <strong>VK Ads / myTarget</strong> 僅使用廣告識別碼（AAID/AD_ID、OAID）提供自願觀看的獎勵廣告。Google Play 版本不含任何付費內購。</p>
+    <h2>3. 資料刪除與兒童隱私（13+）</h2>
+    <p>本遊戲適合 13 歲以上玩家。若需永久刪除雲端資料（30 日內完成），請附上遊戲內玩家 ID 寄信至聯絡信箱。</p>
     <div class="contact-box">
-      <strong>聯絡我們：</strong><br>
-      電子郵件：<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>聯絡我們：</strong>AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      電子郵件：<a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>、<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- 日本語 -->
   <div id="ja" class="card">
     <h1>プライバシーポリシー</h1>
-    <p><em>最終更新日：2026年11月10日</em></p>
-    <p><strong>AV Tech (Sorokina Alesya Viktorovna)</strong> が提供するゲーム <strong>「Aether & Steel: Dark Fantasy Idle」</strong> のプライバシーポリシーです。</p>
-    <h2>1. 情報の収集とお問い合わせ</h2>
-    <p>アカウント登録は必須ではなく、個人を直接特定する情報は収集いたしません。サポート窓口でお送りいただいた連絡先は返信対応のみに使用されます。</p>
-    <h2>2. 広告および決済</h2>
-    <p>広告識別子（OAID/AD_ID）はリワード動画の提供にのみ利用されます。課金決済は各公式ストア経由で安全に行われます。</p>
+    <p class="meta-note"><em>最終更新日：2026年12月16日</em></p>
+    <p>本ポリシーは、<strong>AV Tech Games</strong>（Viktor Aleksandrovich Khobotov）および <strong>AV Tech</strong>（Sorokina Alesya Viktorovna）が提供する <strong>「Aether &amp; Steel: Dark Idle RPG」/「Aether &amp; Steel: Dark Fantasy Idle」</strong>（<code>com.darkfantasy.idle.alchemist</code>）に適用されます。</p>
+    <h2>1. 情報収集・クラウド保存・サポート</h2>
+    <p>アカウント登録は必須ではありません。進行データは端末内に保存され、任意のクラウドバックアップ、ランキング（ニックネーム）、お問い合わせ対応のために匿名UUIDを用いて <strong>Supabase</strong> とHTTPS/TLSで暗号化通信を行います。</p>
+    <h2>2. 第三者サービスと広告</h2>
+    <p><strong>Yandex Mobile Ads</strong> および <strong>VK Ads / myTarget</strong> は、任意のリワード動画広告配信のため広告ID（AAID/AD_ID、OAID）を利用します。Google Play版に有料のアプリ内課金はありません。</p>
+    <h2>3. データ削除と児童のプライバシー（13歳以上）</h2>
+    <p>本ゲームは13歳以上を対象としています。クラウドデータの完全削除（30日以内対応）をご希望の場合は、設定画面のプレイヤーIDを添えてメールにてご連絡ください。</p>
     <div class="contact-box">
-      <strong>お問い合わせ：</strong><br>
-      メールアドレス：<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>お問い合わせ：</strong>AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      メールアドレス：<a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>、<a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- 한국어 -->
   <div id="ko" class="card">
     <h1>개인정보 처리방침</h1>
-    <p><em>최종 업데이트: 2026년 11월 10일</em></p>
-    <p>본 방침은 <strong>AV Tech (Sorokina Alesya Viktorovna)</strong>의 모바일 게임 <strong>"Aether & Steel: Dark Fantasy Idle"</strong>에 적용됩니다.</p>
-    <h2>1. 정보 수집 및 고객지원</h2>
-    <p>본 게임은 회원가입을 필수로 요구하지 않으며 개인 식별 정보를 수집하지 않습니다. 고객지원 문의 시 기재한 연락처는 답변 용도로만 활용됩니다.</p>
-    <h2>2. 광고 및 결제 안내</h2>
-    <p>광고 식별자는 보상형 광고 검증에만 한정하여 사용되며 모든 결제는 공인 앱 마켓을 통해 안전하게 처리됩니다.</p>
+    <p class="meta-note"><em>최종 업데이트: 2026년 12월 16일</em></p>
+    <p>본 방침은 <strong>AV Tech Games</strong>(Viktor Aleksandrovich Khobotov) 및 <strong>AV Tech</strong>(Sorokina Alesya Viktorovna)의 <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong>(<code>com.darkfantasy.idle.alchemist</code>)에 적용됩니다.</p>
+    <h2>1. 정보 수집, 클라우드 저장 및 고객지원</h2>
+    <p>필수 회원가입 없이 이용 가능합니다. 진행 데이터는 기기에 저장되며 클라우드 백업, 리더보드(사용자 지정 닉네임), 고객지원 문의를 위해 익명 UUID 기반으로 <strong>Supabase</strong>와 HTTPS/TLS 암호화 통신을 수행합니다.</p>
+    <h2>2. 제3자 광고 및 결제 안내</h2>
+    <p><strong>Yandex Mobile Ads</strong> 및 <strong>VK Ads / myTarget</strong>는 선택적 보상형 동영상 광고 제공을 위해 광고 ID(AAID/AD_ID, OAID)를 처리할 수 있습니다. Google Play 버전에는 유료 인앱 결제가 포함되어 있지 않습니다.</p>
+    <h2>3. 데이터 삭제 및 아동 보호(만 13세 이상)</h2>
+    <p>본 게임은 만 13세 이상 이용자를 대상으로 합니다. 클라우드 데이터 영구 삭제(접수 후 30일 이내 처리)는 게임 내 플레이어 ID와 함께 아래 이메일로 요청하실 수 있습니다.</p>
     <div class="contact-box">
-      <strong>개발자 문의:</strong><br>
-      이메일: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>개발자 문의:</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      이메일: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- POLSKI -->
   <div id="pl" class="card">
     <h1>Polityka Prywatności</h1>
-    <p><em>Ostatnia aktualizacja: 10 listopada 2026</em></p>
-    <p>Niniejsza Polityka Prywatności dotyczy gry <strong>"Aether & Steel: Dark Fantasy Idle"</strong> stworzonej przez <strong>AV Tech (Sorokina Alesya Viktorovna)</strong>.</p>
-    <h2>1. Gromadzenie danych i Wsparcie</h2>
-    <p>Gra nie wymaga rejestracji konta i minimalizuje przetwarzane dane. Dane kontaktowe przekazane w zgłoszeniu błędu służą wyłącznie do udzielenia odpowiedzi.</p>
-    <h2>2. Partnerzy i Płatności</h2>
-    <p>Identyfikatory reklamowe (OAID/AD_ID) służą wyłącznie do weryfikacji nagród za reklamy. Płatności są obsługiwane bezpiecznie przez oficjalne sklepy.</p>
+    <p class="meta-note"><em>Ostatnia aktualizacja: 16 grudnia 2026</em></p>
+    <p>Niniejsza polityka dotyczy gry <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong> (<code>com.darkfantasy.idle.alchemist</code>) wydawanej przez <strong>AV Tech Games</strong> (Viktor Aleksandrovich Khobotov) i <strong>AV Tech</strong> (Sorokina Alesya Viktorovna).</p>
+    <h2>1. Zbieranie danych, Chmura i Wsparcie</h2>
+    <p>Gra nie wymaga rejestracji. Postęp zapisywany jest lokalnie oraz opcjonalnie synchronizowany za pomocą anonimowego UUID w <strong>Supabase</strong> (kopia w chmurze, ranking z wybranym nickiem, zgłoszenia błędów). Cała transmisja jest szyfrowana (HTTPS/TLS).</p>
+    <h2>2. Partnerzy reklamowi i Płatności</h2>
+    <p><strong>Yandex Mobile Ads</strong> oraz <strong>VK Ads / myTarget</strong> przetwarzają pseudonimowe identyfikatory reklamowe (AAID/AD_ID, OAID) wyłącznie dla dobrowolnych reklam z nagrodą. Wersja Google Play nie zawiera płatnych zakupów w aplikacji.</p>
+    <h2>3. Usuwanie danych i Ochrona dzieci (13+)</h2>
+    <p>Gra jest przeznaczona dla osób od 13 roku życia. Aby trwale usunąć dane z chmury (w ciągu 30 dni), napisz na poniższy adres e-mail, podając swoje ID gracza z Ustawień.</p>
     <div class="contact-box">
-      <strong>Kontakt:</strong><br>
-      E-mail: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>Kontakt:</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      E-mail: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 
   <!-- PORTUGUÊS -->
   <div id="pt" class="card">
     <h1>Política de Privacidade</h1>
-    <p><em>Última atualização: 10 de novembro de 2026</em></p>
-    <p>Esta Política de Privacidade descreve as práticas de <strong>AV Tech (Sorokina Alesya Viktorovna)</strong> no jogo <strong>"Aether & Steel: Dark Fantasy Idle"</strong>.</p>
-    <h2>1. Coleta de Dados e Suporte</h2>
-    <p>O jogo não exige cadastro obrigatório. Os dados informados nos tickets de suporte são utilizados exclusivamente para responder às solicitações dos jogadores.</p>
-    <h2>2. Monetização e Pagamentos</h2>
-    <p>Identificadores de publicidade anônimos são utilizados apenas para anúncios com recompensa. Pagamentos são processados com segurança pelas lojas oficiais.</p>
+    <p class="meta-note"><em>Última atualização: 16 de dezembro de 2026</em></p>
+    <p>Esta Política de Privacidade aplica-se ao jogo <strong>&ldquo;Aether &amp; Steel: Dark Idle RPG&rdquo;</strong> / <strong>&ldquo;Aether &amp; Steel: Dark Fantasy Idle&rdquo;</strong> (<code>com.darkfantasy.idle.alchemist</code>), desenvolvido por <strong>AV Tech Games</strong> (Viktor Aleksandrovich Khobotov) e <strong>AV Tech</strong> (Sorokina Alesya Viktorovna).</p>
+    <h2>1. Coleta de Dados, Nuvem e Suporte</h2>
+    <p>O jogo não exige cadastro pessoal obrigatório. O progresso é salvo localmente e pode ser sincronizado por UUID anônimo no <strong>Supabase</strong> (backup na nuvem, ranking com apelido opcional e tickets de suporte), sempre com criptografia HTTPS/TLS.</p>
+    <h2>2. Serviços de Terceiros e Anúncios</h2>
+    <p><strong>Yandex Mobile Ads</strong> e <strong>VK Ads / myTarget</strong> podem utilizar identificadores de publicidade (AAID/AD_ID, OAID) exclusivamente para anúncios com recompensa opcionais. A edição do Google Play não contém compras pagas no aplicativo.</p>
+    <h2>3. Exclusão de Dados e Crianças (13+)</h2>
+    <p>O jogo é destinado a maiores de 13 anos. Para solicitar a exclusão permanente dos dados na nuvem (em até 30 dias), envie seu ID de jogador por e-mail.</p>
     <div class="contact-box">
-      <strong>Contato:</strong><br>
-      E-mail: <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
+      <strong>Contato:</strong> AV Tech Games (Viktor Aleksandrovich Khobotov) / AV Tech (Sorokina Alesya Viktorovna)<br>
+      E-mail: <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a>, <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>
     </div>
   </div>
 

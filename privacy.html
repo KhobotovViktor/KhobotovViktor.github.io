@@ -154,8 +154,7 @@
 
     <h2>1. Information We Collect &amp; Data Minimization</h2>
     <ul>
-      <li><strong>No mandatory personal registration:</strong> The Game does not require creating an account with your real name, physical address, phone number, contacts list, photos, or precise GPS location.</li>
-      <li><strong>Local &amp; Optional Cloud Saves (Supabase):</strong> Game progress is primarily stored locally on your device. To support optional cloud save backup, cross-device recovery, player gift delivery, and the in-game Leaderboard, the Game assigns a random pseudonymous Player ID (UUID) and may transmit your gameplay progress, chosen display nickname, highest floor reached, and unlocked cosmetic titles/frames to <strong>Supabase</strong>.</li>
+      <li><strong>No mandatory registration (optional Cloud Account):</strong> You can play the entire Game offline without registration. Optionally, you may create a cloud account in <em>Settings &rarr; Cloud</em> using an <strong>email address and password</strong> (powered by <strong>Supabase Auth</strong>) to back up your progress across devices, receive support gifts, and appear on the in-game Leaderboard (chosen display nickname, highest floor reached, and unlocked cosmetic titles/frames). We do not collect your real name, physical address, phone number, contacts list, photos, or precise GPS location.</li>
       <li><strong>In-Game Support Tickets (Supabase):</strong> If you voluntarily submit a support request inside the Game, we process your message, optional contact info you choose to share (such as Email or Telegram @username), and technical diagnostics (app version, current floor, device model, OS version) solely to investigate issues and reply to you.</li>
       <li><strong>Advertising &amp; Technical Identifiers:</strong> To serve optional rewarded video ads (initiated only by the player), enforce frequency caps, and prevent ad fraud, our advertising SDK partners may collect pseudonymous device/advertising identifiers (<strong>Google Advertising ID / AAID / AD_ID</strong>, OAID), IP address, approximate coarse location, device characteristics, and ad interaction metrics.</li>
     </ul>
@@ -177,11 +176,11 @@
 
     <div id="deletion" class="deletion-box">
       <h2 style="margin-top:0;">4. Account &amp; Data Deletion</h2>
-      <p>You can delete your data at any time:</p>
+      <p>You can permanently delete your cloud account and all associated data at any time using either method:</p>
       <ul>
-        <li><strong>Local device data:</strong> Use <em>Settings &rarr; Reset Progress</em> inside the Game, or clear the app data / uninstall the Game from your device.</li>
-        <li><strong>Cloud data (Supabase cloud save, Player ID, Leaderboard entry, and Support tickets):</strong> Email us at <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (or <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) with the subject <strong>&ldquo;Data Deletion Request — Aether &amp; Steel&rdquo;</strong> and include your in-game <strong>Player ID</strong> (visible in Settings) or leaderboard nickname.</li>
-        <li><strong>Processing time:</strong> All associated cloud records are permanently deleted within <strong>30 days</strong> of receiving your request, with no personal data retained afterward.</li>
+        <li><strong>Directly inside the Game (Instant):</strong> Open <em>Settings &rarr; Cloud</em> while signed in and tap <strong>&ldquo;Delete Account&rdquo;</strong>. Confirming immediately and permanently deletes your cloud account (email &amp; password), Supabase cloud save, Leaderboard entry, player gifts, and associated support tickets.</li>
+        <li><strong>By Email Request (Web / Outside the App):</strong> Email us at <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (or <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) with the subject <strong>&ldquo;Account &amp; Data Deletion — Aether &amp; Steel&rdquo;</strong> and specify your registered account email or Leaderboard nickname. Confirmed requests are permanently deleted within <strong>30 days</strong>, with no personal data retained afterward.</li>
+        <li><strong>Local device data:</strong> Use <em>Settings &rarr; General &rarr; Reset Progress</em> inside the Game, or uninstall the Game / clear app storage on your device.</li>
       </ul>
     </div>
 
@@ -217,8 +216,7 @@
     <h2>1. Сбор и обработка данных</h2>
     <p>Мы соблюдаем принцип минимизации собираемых данных:</p>
     <ul>
-      <li><strong>Без обязательной регистрации:</strong> Игра не требует ввода ФИО, паспортных данных, домашнего адреса, номера телефона, доступа к контактам или точной геолокации.</li>
-      <li><strong>Локальные и облачные сохранения, Таблица лидеров (Supabase):</strong> Игровой прогресс хранится локально на устройстве. Для резервного копирования прогресса, доставки подарков поддержки и работы Таблицы лидеров создаётся обезличенный идентификатор игрока (UUID); в облачную базу <strong>Supabase</strong> передаются игровое сохранение, выбранный игроком никнейм, рекорд этажа и декоративные титулы/рамки.</li>
+      <li><strong>Без обязательной регистрации (добровольный облачный аккаунт):</strong> В Игру можно играть полностью оффлайн без аккаунта. По желанию в разделе <em>Настройки &rarr; Облако</em> можно создать облачный аккаунт по <strong>электронной почте и паролю</strong> (через <strong>Supabase Auth</strong>) для резервного копирования прогресса, доставки подарков поддержки и участия в Таблице лидеров (выбранный никнейм, рекорд этажа, титулы/рамки). Мы не запрашиваем ФИО, паспортные данные, адрес, номер телефона, контакты или точную геолокацию.</li>
       <li><strong>Служба поддержки и тикеты (Supabase):</strong> При добровольной отправке обращения через встроенную форму поддержки пользователь может указать контакт (Email или Telegram @username) исключительно для получения ответа. Техническая диагностика (версия игры, этаж, модель устройства, версия ОС) используется только для исправления ошибок.</li>
       <li><strong>Рекламные и технические идентификаторы:</strong> Для показа добровольной видеорекламы с вознаграждением (запускаемой только по нажатию игрока), ограничения частоты показов и защиты от фрода рекламные SDK могут обрабатывать обезличенные идентификаторы (<strong>Google Advertising ID / AAID / AD_ID</strong>, OAID), IP-адрес, модель устройства и события взаимодействия с рекламой.</li>
     </ul>
@@ -241,9 +239,9 @@
     <div class="deletion-box">
       <h2 style="margin-top:0;">4. Права пользователя и удаление данных</h2>
       <ul>
-        <li><strong>Локальные данные:</strong> можно удалить в любой момент через <em>Настройки &rarr; Сброс прогресса</em> либо удалив приложение / очистив его кэш на устройстве.</li>
-        <li><strong>Облачные данные (сохранение Supabase, Player ID, запись в Таблице лидеров, тикеты поддержки):</strong> отправьте письмо на <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (или <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) с темой <strong>«Удаление данных — Aether &amp; Steel»</strong> и укажите свой игровой <strong>Player ID</strong> (из раздела Настроек) или никнейм.</li>
-        <li><strong>Срок удаления:</strong> все связанные облачные записи безвозвратно удаляются в течение <strong>30 дней</strong> с момента обращения.</li>
+        <li><strong>Прямо в игре (мгновенно):</strong> Откройте <em>Настройки &rarr; Облако</em> в авторизованном аккаунте и нажмите <strong>«Удалить аккаунт»</strong>. После подтверждения ваш аккаунт (почта и пароль), облачное сохранение Supabase, запись в Таблице лидеров, подарки и тикеты поддержки будут безвозвратно удалены.</li>
+        <li><strong>По запросу на электронную почту:</strong> Отправьте письмо на <a href="mailto:hobotov.viktor92@gmail.com">hobotov.viktor92@gmail.com</a> (или <a href="mailto:asorokina857@gmail.com">asorokina857@gmail.com</a>) с темой <strong>«Удаление аккаунта — Aether &amp; Steel»</strong> и укажите почту аккаунта или никнейм. Все связанные облачные записи удаляются навсегда в течение <strong>30 дней</strong>.</li>
+        <li><strong>Локальные данные на устройстве:</strong> Удалите в любой момент через <em>Настройки &rarr; Общее &rarr; Сброс прогресса</em> либо удалив приложение с устройства.</li>
       </ul>
     </div>
 

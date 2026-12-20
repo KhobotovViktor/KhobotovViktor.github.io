@@ -1,5 +1,29 @@
 [
   {
+    "slug": "amber_pangolin",
+    "ruName": "Янтарный панголин",
+    "facing": "right",
+    "width": 446,
+    "height": 260,
+    "idleFrames": 16,
+    "attackFrames": 32,
+    "idleMode": "cosine_flow",
+    "idlePlan": {
+      "mode": "cosine_flow",
+      "calm_max": 7
+    },
+    "peakAttackVideoFrame": 35,
+    "isFlying": false,
+    "baseH": 68,
+    "anchorXRatio": 0.46,
+    "bodyWidthRatio": 0.749,
+    "groundYOffsetRatio": 0.084,
+    "scaleModifier": 1.0,
+    "shadowRxRatio": 0.24,
+    "shadowDxRatio": -0.174,
+    "totalKB": 1955.7
+  },
+  {
     "slug": "astral_cat",
     "ruName": "Астральный кот",
     "facing": "right",
@@ -276,6 +300,58 @@
     "shadowRxRatio": 0.24,
     "shadowDxRatio": -0.116,
     "totalKB": 1215.3
+  },
+  {
+    "slug": "sand_jackal",
+    "ruName": "Песчаный шакал",
+    "facing": "right",
+    "width": 472,
+    "height": 260,
+    "idleFrames": 16,
+    "attackFrames": 32,
+    "idleMode": "forward_wrap",
+    "idlePlan": {
+      "mode": "forward_wrap",
+      "t_start": 82,
+      "h_end": 5,
+      "d_ov": 6.13
+    },
+    "peakAttackVideoFrame": 36,
+    "isFlying": false,
+    "baseH": 70,
+    "anchorXRatio": 0.506,
+    "bodyWidthRatio": 0.633,
+    "groundYOffsetRatio": 0.023,
+    "scaleModifier": 1.0,
+    "shadowRxRatio": 0.504,
+    "shadowDxRatio": -0.046,
+    "totalKB": 2484.6
+  },
+  {
+    "slug": "spore_newt",
+    "ruName": "Споровый тритон",
+    "facing": "right",
+    "width": 519,
+    "height": 260,
+    "idleFrames": 16,
+    "attackFrames": 32,
+    "idleMode": "forward_wrap",
+    "idlePlan": {
+      "mode": "forward_wrap",
+      "t_start": 82,
+      "h_end": 5,
+      "d_ov": 3.66
+    },
+    "peakAttackVideoFrame": 37,
+    "isFlying": false,
+    "baseH": 66,
+    "anchorXRatio": 0.499,
+    "bodyWidthRatio": 0.742,
+    "groundYOffsetRatio": 0.038,
+    "scaleModifier": 1.0,
+    "shadowRxRatio": 0.373,
+    "shadowDxRatio": -0.35,
+    "totalKB": 2479.9
   },
   {
     "slug": "void_drake",
